@@ -1,0 +1,91 @@
+{
+  "groups": [
+    {
+      "title": "Default Content",
+      "id": "default",
+      "components": [
+        {
+          "...": "./_text.json#/definitions"
+        },
+        {
+          "...": "./_title.json#/definitions"
+        },
+        {
+          "...": "./_image.json#/definitions"
+        },
+        {
+          "...": "./_button.json#/definitions"
+        }
+      ]
+    },
+    {
+      "title": "Sections",
+      "id": "sections",
+      "components": [
+        {
+          "...": "./_section.json#/definitions"
+        }
+      ]
+    },
+    {
+      "title": "Blocks",
+      "id": "blocks",
+      "components": [
+        {
+          "...": "../blocks/accordion/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/cards/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/carousel/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/columns/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/embed/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/form/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/fragment/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/hero/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/modal/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/quote/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/search/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/table/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/video/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks-xwalk/library-metadata/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks-xwalk/tab-list/_*.json#/definitions"
+        }
+      ]
+    },
+    {
+      "title": "Tabs",
+      "id": "tabs",
+      "components": [
+        {
+          "...": "../blocks/tab-list/_*.json#/definitions"
+        }
+      ]
+    }
+  ]
+}

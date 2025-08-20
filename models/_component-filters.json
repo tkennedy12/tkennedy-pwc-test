@@ -1,0 +1,18 @@
+[
+  {
+    "id": "main",
+    "components": [
+      "section",
+      "tab-panel"
+    ]
+  },
+  {
+    "...": "./_section.json#/filters"
+  },
+  {
+    "...": "../blocks/*/_*.json#/filters"
+  },
+  {
+    "...": "../blocks-xwalk/*/_*.json#/filters"
+  }
+]
